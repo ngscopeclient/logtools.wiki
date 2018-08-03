@@ -2,8 +2,6 @@ Logtools has a standardized set of command-line arguments that applications can 
 
 There are five possible verbosity levels: error, warning, notice, verbose, and debug. The default level is "notice".
 
-# Arguments
-
 ## -q, --quiet
 
 Decreases logging level. Can be specified once to reduce log level to "warnings", or twice to reduce log level to "errors only". Errors cannot be hidden.
